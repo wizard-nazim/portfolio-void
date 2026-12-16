@@ -10,15 +10,15 @@
    
 ### Notes from the author
 
-> The system design follows a component-architecture approach, with a pinch of hope and dreams doing the heavy lifting for the 3D rendering. That code is a mess. Mapping GIFs, images, and videos onto Three.js objects meant stacking simultaneous tags on meshes just to get identifiers logged to the console, so I could work out which object needed changing and how to attach a component to it in place. Painful — and I learned a lot. The successor project fixes this with a cleaner separation of concerns.
+> The system design follows a component-architecture approach, with a pinch of hope and dreams doing the heavy lifting for the 3D rendering. That code is a mess. Mapping GIFs, images, and videos onto Three.js objects meant stacking simultaneous tags on meshes just to get identifiers logged to the console, so I could work out which object needed changing and how to attach a component to it in place. Painful lmao, I learned a lot. The successor project fixes this with a cleaner separation of concerns.
 >
 > — *wizard nazim*
 
 This repo is kept as-is for reference.
 
-> **Status:** This repository is an archived first-generation portfolio. It is no longer deployed. Development continues in a private, two-service distributed system at **[desclution.vercel.app](https://desclution.vercel.app/)**.
+> **Status:** This repository is an archived first portfolio. It is no longer deployed. Development continues in a private, two-service distributed system at **[desclution.vercel.app](https://desclution.vercel.app/)**.
 
-A personal portfolio for **Nazim Rafudeen** — artist, musician, and developer based in Cape Town, South Africa. Built with Next.js 14, TypeScript, Tailwind CSS, and Three.js, with a vintage synthwave / newsprint aesthetic.
+A personal portfolio by **Nazim Rafudeen** — artist, musician, and developer based in Cape Town, South Africa. Built with Next.js 14, TypeScript, Tailwind CSS, and Three.js, with a vintage synthwave / newsprint aesthetic.
 
  ![License](https://img.shields.io/github/license/wizard-nazim/portfolio-void) 
  ![Last commit](https://img.shields.io/github/last-commit/wizard-nazim/portfolio-void) 
